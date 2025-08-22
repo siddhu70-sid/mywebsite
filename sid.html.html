@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Siddharth Kumar - Personal Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #e3f2fd, #fce4ec);
+    }
+    header {
+      background: url('https://picsum.photos/1200/300') no-repeat center center/cover;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3rem;
+      text-shadow: 2px 2px 5px black;
+    }
+    header p {
+      font-size: 1.2rem;
+      text-shadow: 1px 1px 3px black;
+    }
+    nav {
+      background: #444;
+      padding: 10px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: yellow;
+    }
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    section img {
+      width: 200px;
+      border-radius: 50%;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      margin-top: 20px;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    form {
+      max-width: 400px;
+      margin: auto;
+      text-align: left;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+    button {
+      padding: 10px 20px;
+      background: #333;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Siddharth Kumar</h1>
+    <p>Welcome to my personal website!</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h2>Home</h2>
+    <p>Namaste! Mera naam <b>Siddharth Kumar</b> hai. Yeh mera personal website hai jahan aap mere baare mein jaan sakte ho.</p>
+    <img src="sid.png" alt="Meri Photo">
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Main Siddharth Kumar hu.  
+      Mujhe web development aur technology pasand hai.  
+      Main abhi apna career bana raha hoon.  
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <b>siddharthkumarekc123@gmail.com</b></p>
+    <p>Phone: <b>7050179908</b></p>
+
+    <h3>Contact Form</h3>
+    <form>
+      <label>Naam:</label>
+      <input type="text" placeholder="Apna naam likhiye">
+      <label>Email:</label>
+      <input type="email" placeholder="Apna email likhiye">
+      <label>Message:</label>
+      <textarea rows="4" placeholder="Apna message likhiye"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Siddharth Kumar | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
